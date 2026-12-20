@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+@theme {
+    --color-primaire: #3459ba;
+    --color-secondaire: #4682b4;
+    --color-surface: #bde5ff;
+    --color-fond-general: #f9f9f9;
+    --color-fond-section: #00000033;
+    --color-validation: #27ae60;
+    --color-fond-valide: #b5eccc;
+    --color-alerte: #e74c3c;
+    --color-fond-alerte: #ecbbb6;
+    --color-texte-bouton: #ffffff;
+    --color-survol-primaire: #3b6df1;
+    --color-survol-secondaire: #16588f;
+    --color-actif-primaire: #082f49;
+    --color-actif-secondaire: #0f436e;
+    --color-desactive: #595959;
+    --color-texte-courant: #333333;
+    --color-texte-secondaire: #2c3e50;
+    --color-texte-description: #7f8c8d;
+
+    --font-titre: 'Montserrat', sans-serif;
+    --font-courant: 'Noto Serif';
+
+    --radius-carte: 0.75rem;
+    --radius-bouton: 0.5rem;
+    --radius-tag: 0.625rem;
+}
+
+@layer components {
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 min-h-11 px-3 rounded-bouton font-bold cursor-pointer transition-colors duration-200;
+        @apply focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primaire;
+        @apply disabled:bg-desactive text-texte-bouton disabled:cursor-not-allowed;
+    }
+    .btn-primaire {
+        @apply bg-primaire text-texte-bouton hover:bg-survol-primaire active:bg-actif-primaire;
+    }
+    .btn-secondaire {
+        @apply bg-secondaire text-texte-bouton hover:bg-survol-secondaire active:bg-actif-secondaire;
+    }
+    .lien-nav {
+        @apply rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primaire;
+    }
+}

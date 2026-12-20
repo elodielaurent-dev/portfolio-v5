@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <title>Mes projets-Elodie Laurent</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./src/style.css" />
+    </head>
+    <body class="bg-fond-general text-texte-courant font-courant overflow-x-hidden">
+        <a
+            href="#contenu"
+            class="sr-only focus:not-sr-only focus:fixed focus:top-20 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-bouton focus:bg-fond-general focus:text-primaire focus:font-semibold focus:shadow-md focus:border focus:border-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primaire"
+        >
+            Aller au contenu
+        </a>
+        <!--En-tête-->
+        <header class="bg-surface text-primaire relative">
+            <div class="w-full mx-auto px-4 py-4 flex items-center justify-between md:px-6">
+                <a href="index.html" class="text-xl font-bold text-primaire lien-nav font-titre"
+                    >🚀 Elodie Laurent</a
+                >
+
+                <details class="group md:hidden">
+                    <summary
+                        class="list-none [&::-webkit-details-marker]:hidden flex items-center gap-2 min-h-11 px-4 rounded-bouton text-primaire border border-primaire font-bold cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primaire"
+                    >
+                        <span aria-hidden="true" class="group-open:hidden">☰</span>
+                        <span aria-hidden="true" class="hidden group-open:inline">✕</span>
+                        Menu
+                    </summary>
+
+                    <nav
+                        aria-label="Navigation mobile"
+                        class="absolute right-0 top-full mt-2 w-64 z-10 bg-fond-general text-primaire"
+                    >
+                        <ul class="flex flex-col px-4 py-2 items-center">
+                            <li>
+                                <a
+                                    href="index.html"
+                                    aria-current="page"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Accueil
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="#a-propos"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    A propos
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="#competences"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Compétences
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="projets.html"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Projets
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="contact.html"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </details>
+
+                <nav aria-label="Navigation principale" class="hidden md:block text-primaire">
+                    <ul class="flex gap-6 font-bold">
+                        <li>
+                            <a
+                                href="index.html"
+                                aria-current="page"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#a-propos" class="lien-nav inline-flex items-center min-h-11"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="#competences"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Compétences</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="projets.html"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Projets</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="contact.html"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Contact</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main id="contenu" class="mx-4 md:mx-20">
+            <section class="max-w-280 mx-auto p-8 text-center space-y-5">
+                <h1 class="text-3xl md:text-4xl font-bold text-primaire font-titre">Mes projets</h1>
+                <p class="text-texte-courant leading-relaxed">
+                    Découvrez mes réalisations et mes projets en cours
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8 gap-6">
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-portfolio.jpg"
+                                alt="Aperçu de mon site web portfolio"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-carte"
+                            />
+                        </div>
+                        <div class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-12">
+                            <h2
+                                class="text-2xl md:text-3xl font-semibold text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Portfolio
+                            </h2>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Portfolio personnel de développeur web, valorisant mon parcours, mes
+                                compétences techniques et mes différents projets de réalisation.
+                            </p>
+
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-agence-web.jpg"
+                                alt="Aperçu de mon site web fait pour une agence web"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-carte"
+                            />
+                        </div>
+                        <div class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-12">
+                            <h2
+                                class="text-2xl md:text-3xl font-semibold text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Agence Web
+                            </h2>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Site web pour l'agence « DigiWave », valorisant ses prestations en
+                                développement, web design et SEO ainsi que ses retours clients
+                            </p>
+
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-dashboard.jpg"
+                                alt="Aperçu de mon site web dashboard"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-carte"
+                            />
+                        </div>
+                        <div class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-12">
+                            <h2
+                                class="text-2xl md:text-3xl font-semibold text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Dashboard
+                            </h2>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Tableau de bord interactif « Dashboard », conçu pour visualiser,
+                                analyser et suivre des données personnelles en un coup d'œil en
+                                temps réel.
+                            </p>
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-restaurant.jpg"
+                                alt="Aperçu de mon site web La belle assiette"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-carte"
+                            />
+                        </div>
+                        <div class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-12">
+                            <h2
+                                class="text-2xl md:text-3xl font-semibold text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Site Restaurant
+                            </h2>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Création d'une page élégante et responsive pour un
+                                restaurant,mettant en valeur sa carte, son ambiance et ses
+                                informations pratiques.
+                            </p>
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div
+                            class="bg-secondaire shrink-0 w-full aspect-video object-cover rounded-carte flex items-center justify-center text-5xl sm:text-6xl mx-auto"
+                        >
+                            🛒
+                        </div>
+                        <div class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-12">
+                            <h2
+                                class="text-2xl md:text-3xl font-semibold text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Vente e-commerce
+                            </h2>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Site e-commerce moderne et complet, conçu pour la présentation de
+                                produits et la gestion fluide des achats en ligne.
+                            </p>
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div
+                            class="bg-secondaire shrink-0 w-full aspect-video object-cover rounded-carte flex items-center justify-center text-5xl sm:text-6xl mx-auto"
+                        >
+                            🍳
+                        </div>
+                        <div class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-12">
+                            <h2
+                                class="text-2xl md:text-3xl font-semibold text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Recette de cuisine
+                            </h2>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Site culinaire « Recette de cuisine », proposant une sélection de
+                                recettes simples et rapides à réaliser au quotidien
+                            </p>
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="w-full bg-surface mt-12 md:mt-16 text-primaire">
+            <div
+                class="w-full mx-auto px-4 py-4 md:px-6 flex flex-col md:flex-row-reverse items-center justify-between gap-4 text-center md:text-left"
+            >
+                <nav
+                    aria-label="Liens sociaux et contact"
+                    class="flex flex-col md:flex-row items-center justify-center gap-3 md:gap-6 text-sm font-medium"
+                >
+                    <a
+                        href="https://github.com/elodielaurent-dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="min-h-11 inline-flex items-center justify-center px-2 rounded underline hover:text-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-survol-primaire"
+                    >
+                        GitHub
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/elodie-laurent-a77881196/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="min-h-11 inline-flex items-center justify-center px-2 rounded underline hover:text-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-survol-primaire"
+                    >
+                        LinkedIn
+                    </a>
+                    <a
+                        href="mailto:elodielaurent36100@gmail.com"
+                        class="min-h-11 inline-flex items-center justify-center px-2 rounded underline hover:text-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-survol-primaire"
+                    >
+                        Email
+                    </a>
+                </nav>
+
+                <p class="text-sm">© 2026 Elodie Laurent</p>
+            </div>
+        </footer>
+    </body>
+</html>

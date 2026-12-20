@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Elodie - Portfolio</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="./src/style.css" />
+    </head>
+
+    <body class="bg-fond-general text-texte-courant font-courant overflow-x-hidden">
+        <a
+            href="#contenu"
+            class="sr-only focus:not-sr-only focus:fixed focus:top-20 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-bouton focus:bg-fond-general focus:text-primaire focus:font-semibold focus:shadow-md focus:border focus:border-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primaire"
+        >
+            Aller au contenu
+        </a>
+        <!--En-tête-->
+        <header class="bg-surface text-primaire relative">
+            <div class="w-full mx-auto px-4 py-4 flex items-center justify-between md:px-6">
+                <a href="index.html" class="text-xl font-bold text-primaire lien-nav"
+                    >🚀 Elodie Laurent</a
+                >
+
+                <details class="group md:hidden">
+                    <summary
+                        class="list-none [&::-webkit-details-marker]:hidden flex items-center gap-2 min-h-11 px-4 rounded-bouton text-primaire border border-primaire font-bold cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primaire"
+                    >
+                        <span aria-hidden="true" class="group-open:hidden">☰</span>
+                        <span aria-hidden="true" class="hidden group-open:inline">✕</span>
+                        Menu
+                    </summary>
+
+                    <nav
+                        aria-label="Navigation mobile"
+                        class="absolute right-0 top-full mt-2 w-64 z-10 bg-fond-general text-primaire"
+                    >
+                        <ul class="flex flex-col px-4 py-2 items-center">
+                            <li>
+                                <a
+                                    href="index.html"
+                                    aria-current="page"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Accueil
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="#a-propos"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    A propos
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="#competences"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Compétences
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="projets.html"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Projets
+                                </a>
+                            </li>
+                            <li>
+                                <a
+                                    href="contact.html"
+                                    class="py-4 font-bold lien-nav min-h-11 flex items-center justify-center"
+                                >
+                                    Contact
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </details>
+
+                <nav aria-label="Navigation principale" class="hidden md:block text-primaire">
+                    <ul class="flex gap-6 font-bold">
+                        <li>
+                            <a
+                                href="index.html"
+                                aria-current="page"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#a-propos" class="lien-nav inline-flex items-center min-h-11"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="#competences"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Compétences</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="projets.html"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Projets</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="contact.html"
+                                class="lien-nav inline-flex items-center min-h-11"
+                                >Contact</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main id="contenu" class="mx-4 md:mx-20">
+            <section
+                class="max-w-280 mx-auto p-8 rounded-2xl flex flex-col gap-8 items-center justify-between md:flex-row-reverse"
+            >
+                <div class="shrink-0 w-48 md:w-64 lg:w-72">
+                    <img
+                        src="images/photo-presentation.jpg"
+                        alt="Photo de mon avatar"
+                        width="160"
+                        height="160"
+                        class="size-40 mx-auto my-4 md:my-0 rounded-full"
+                    />
+                </div>
+
+                <div class="flex-1 max-w-xl mx-auto space-y-5 text-center">
+                    <h1 class="text-3xl md:text-4xl font-bold text-primaire font-titre">
+                        Elodie Laurent
+                    </h1>
+
+                    <p class="text-texte-courant leading-relaxed">
+                        Développeuse web en formation, je cherche un stage pour fin Mars
+                    </p>
+
+                    <div class="pt-2">
+                        <a href="#projets" class="btn btn-primaire"> Voir mes projets </a>
+                    </div>
+                    <div class="pt-2">
+                        <a href="#cv" class="btn btn-secondaire"> Télécharger mon CV </a>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2
+                    class="text-2xl md:text-3xl font-semibold text-primaire mt-12 md:mt-16 text-center font-titre"
+                >
+                    Mes projets
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-8 gap-6">
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-restaurant.jpg"
+                                alt="Aperçu de mon projet Restaurant"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-lg"
+                            />
+                        </div>
+                        <div
+                            class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-2 sm:px-6 lg:px-10"
+                        >
+                            <h3
+                                class="text-2xl font-medium text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Restaurant
+                            </h3>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Création d'une page élégante et responsive pour un restaurant,
+                                mettant en valeur sa carte, son ambiance et ses informations
+                                pratiques.
+                            </p>
+
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-portfolio.jpg"
+                                alt="Aperçu de mon site web portfolio"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-lg"
+                            />
+                        </div>
+                        <div
+                            class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-2 sm:px-6 lg:px-10"
+                        >
+                            <h3
+                                class="text-2xl font-medium text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Portfolio
+                            </h3>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Portfolio personnel de développeur web, valorisant mon parcours, mes
+                                compétences techniques et mes différents projets de réalisation.
+                            </p>
+
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article
+                        class="min-h-120 lg:min-h-136 bg-fond-section p-4 rounded-carte flex flex-col group motion-safe:transition motion-safe:hover:-translate-y-1 hover:shadow-lg has-focus-visible:-translate-y-1 has-focus-visible:shadow-lg"
+                    >
+                        <div class="flex justify-center">
+                            <img
+                                src="images/image projet-agence-web.jpg"
+                                alt="Aperçu de mon site web fait pour une agence web"
+                                width="320"
+                                height="180"
+                                class="w-full aspect-video object-cover rounded-lg"
+                            />
+                        </div>
+                        <div
+                            class="flex-1 flex flex-col text-center space-y-4 lg:space-y-5 px-2 sm:px-6 lg:px-10"
+                        >
+                            <h3
+                                class="text-2xl font-medium text-primaire mt-6 font-titre group-hover:text-survol-primaire group-has-focus-visible:text-survol-primaire transition-colors"
+                            >
+                                Agence Web
+                            </h3>
+
+                            <div class="flex justify-center items-center gap-6">
+                                <span class="bg-surface px-3 py-1 rounded-tag">HTML</span>
+                                <span class="bg-surface px-3 py-1 rounded-tag">CSS</span>
+                            </div>
+
+                            <p class="flex-1 text-texte-courant leading-relaxed">
+                                Site web pour l'agence « DigiWave », valorisant ses prestations en
+                                développement, web design et SEO ainsi que ses retours clients
+                            </p>
+
+                            <a href="#" class="btn btn-primaire"
+                                >Voir le projet
+                                <span
+                                    class="inline-block transition-transform duration-200 group-hover:translate-x-1 group-has-focus-visible:translate-x-1"
+                                >
+                                    →
+                                </span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="competences" class="mt-12 md:mt-16 min-w-0">
+                <h2 class="text-2xl md:text-3xl font-semibold text-primaire text-center font-titre">
+                    Mes compétences
+                </h2>
+                <div class="overflow-x-auto w-full max-w-full mt-6">
+                    <table
+                        class="w-full max-w-2xl mx-auto bg-fond-general text-texte-courant rounded-carte shadow-sm border-collapse overflow-hidden"
+                    >
+                        <caption class="sr-only">
+                            Mes compétences techniques
+                        </caption>
+                        <thead
+                            class="bg-surface text-primaire font-titre text-sm uppercase tracking-wider"
+                        >
+                            <tr>
+                                <th scope="col" class="px-4 py-3 font-semibold text-left">
+                                    Technologie
+                                </th>
+                                <th scope="col" class="px-4 py-3 font-semibold text-right">
+                                    Niveau
+                                </th>
+                                <th scope="col" class="px-4 py-3 font-semibold text-right">
+                                    Expérience
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr
+                                class="border-b border-fond-section hover:bg-surface/30 transition-colors"
+                            >
+                                <td
+                                    data-label="Technologie"
+                                    class="px-4 py-3.5 text-left align-middle"
+                                >
+                                    HTML5
+                                </td>
+                                <td
+                                    data-label="Niveau"
+                                    class="px-4 py-3.5 text-right font-medium text-primaire align-middle"
+                                >
+                                    Avancé
+                                    <div
+                                        class="w-28 sm:w-36 h-2 ml-auto mt-1.5 bg-fond-section rounded-full overflow-hidden"
+                                    >
+                                        <span
+                                            class="block h-full bg-primaire rounded-full"
+                                            style="width: 80%"
+                                        ></span>
+                                    </div>
+                                </td>
+                                <td
+                                    data-label="Expérience"
+                                    class="px-4 py-3.5 text-right text-sm text-texte-description align-middle"
+                                >
+                                    6 mois
+                                </td>
+                            </tr>
+                            <tr
+                                class="border-b border-fond-section hover:bg-surface/30 transition-colors"
+                            >
+                                <td
+                                    data-label="Technologie"
+                                    class="px-4 py-3.5 text-left align-middle"
+                                >
+                                    CSS3
+                                </td>
+                                <td
+                                    data-label="Niveau"
+                                    class="px-4 py-3.5 text-right font-medium text-primaire align-middle"
+                                >
+                                    Intermédiaire
+                                    <div
+                                        class="w-28 sm:w-36 h-2 ml-auto mt-1.5 bg-fond-section rounded-full overflow-hidden"
+                                    >
+                                        <span
+                                            class="block h-full bg-primaire rounded-full"
+                                            style="width: 60%"
+                                        ></span>
+                                    </div>
+                                </td>
+                                <td
+                                    data-label="Expérience"
+                                    class="px-4 py-3.5 text-right text-sm text-texte-description align-middle"
+                                >
+                                    6 mois
+                                </td>
+                            </tr>
+                            <tr
+                                class="border-b border-fond-section hover:bg-surface/30 transition-colors"
+                            >
+                                <td
+                                    data-label="Technologie"
+                                    class="px-4 py-3.5 text-left align-middle"
+                                >
+                                    Flexbox / Grid
+                                </td>
+                                <td
+                                    data-label="Niveau"
+                                    class="px-4 py-3.5 text-right font-medium text-primaire align-middle"
+                                >
+                                    Intermédiaire
+                                    <div
+                                        class="w-28 sm:w-36 h-2 ml-auto mt-1.5 bg-fond-section rounded-full overflow-hidden"
+                                    >
+                                        <span
+                                            class="block h-full bg-primaire rounded-full"
+                                            style="width: 60%"
+                                        ></span>
+                                    </div>
+                                </td>
+                                <td
+                                    data-label="Expérience"
+                                    class="px-4 py-3.5 text-right text-sm text-texte-description align-middle"
+                                >
+                                    3 mois
+                                </td>
+                            </tr>
+                            <tr
+                                class="border-b border-fond-section hover:bg-surface/30 transition-colors"
+                            >
+                                <td
+                                    data-label="Technologie"
+                                    class="px-4 py-3.5 text-left align-middle"
+                                >
+                                    Responsive Design
+                                </td>
+                                <td
+                                    data-label="Niveau"
+                                    class="px-4 py-3.5 text-right font-medium text-primaire align-middle"
+                                >
+                                    Intermédiaire
+                                    <div
+                                        class="w-28 sm:w-36 h-2 ml-auto mt-1.5 bg-fond-section rounded-full overflow-hidden"
+                                    >
+                                        <span
+                                            class="block h-full bg-primaire rounded-full"
+                                            style="width: 60%"
+                                        ></span>
+                                    </div>
+                                </td>
+                                <td
+                                    data-label="Expérience"
+                                    class="px-4 py-3.5 text-right text-sm text-texte-description align-middle"
+                                >
+                                    1 mois
+                                </td>
+                            </tr>
+                            <tr
+                                class="border-b border-fond-section hover:bg-surface/30 transition-colors"
+                            >
+                                <td
+                                    data-label="Technologie"
+                                    class="px-4 py-3.5 text-left align-middle"
+                                >
+                                    Formulaires HTML
+                                </td>
+                                <td
+                                    data-label="Niveau"
+                                    class="px-4 py-3.5 text-right font-medium text-primaire align-middle"
+                                >
+                                    Débutant+
+                                    <div
+                                        class="w-28 sm:w-36 h-2 ml-auto mt-1.5 bg-fond-section rounded-full overflow-hidden"
+                                    >
+                                        <span
+                                            class="block h-full bg-primaire rounded-full"
+                                            style="width: 45%"
+                                        ></span>
+                                    </div>
+                                </td>
+                                <td
+                                    data-label="Expérience"
+                                    class="px-4 py-3.5 text-right text-sm text-texte-description align-middle"
+                                >
+                                    En cours
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        <footer class="mt-12 md:mt-16 w-full bg-surface text-primaire">
+            <div
+                class="w-full mx-auto px-4 py-4 md:px-6 flex flex-col md:flex-row-reverse items-center justify-between gap-4 text-center md:text-left"
+            >
+                <nav
+                    aria-label="Liens sociaux et contact"
+                    class="flex flex-col md:flex-row items-center justify-center gap-3 md:gap-6 text-sm font-medium"
+                >
+                    <a
+                        href="https://github.com/elodielaurent-dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="min-h-11 inline-flex items-center justify-center px-2 rounded underline hover:text-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-survol-primaire"
+                    >
+                        GitHub
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/elodie-laurent-a77881196/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="min-h-11 inline-flex items-center justify-center px-2 rounded underline hover:text-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-survol-primaire"
+                    >
+                        LinkedIn
+                    </a>
+                    <a
+                        href="mailto:elodielaurent36100@gmail.com"
+                        class="min-h-11 inline-flex items-center justify-center px-2 rounded underline hover:text-survol-primaire focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-survol-primaire"
+                    >
+                        Email
+                    </a>
+                </nav>
+
+                <p class="text-sm">© 2026 Elodie Laurent</p>
+            </div>
+        </footer>
+    </body>
+</html>
